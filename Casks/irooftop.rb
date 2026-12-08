@@ -1,9 +1,9 @@
 cask "irooftop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.10"
-  sha256 arm:   "e65b5f39760575f5d6976f77b41e68b24fe3d1440c7f90817f9019dc7dac345e",
-         intel: "35e6236a395480d604898097ce3c674a66157b1e71ed21181614eb0e458dc2b1"
+  version "0.5.11"
+  sha256 arm:   "212b9ebc5715715e60bab66d138dd5d0c61597a3e3c7d4627c7ab13d4c7b16ca",
+         intel: "474b70af7ebd6b93c421bbfe7705bb18504cd951f94cc10a6dc52d915c271ad1"
 
   url "https://github.com/irooftop/rooftop/releases/download/v#{version}/iRoof.top_#{version}_#{arch}.dmg"
   name "iRoof.top"
